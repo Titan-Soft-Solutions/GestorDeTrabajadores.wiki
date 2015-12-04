@@ -75,4 +75,3 @@ La documentación relativa al sistema además de ser clara y concisa, y ayudar a
 * La documentación deberá estar bien redactada, de manera que facilite la comprensión. Se deben usar términos de dominio del problema con los que clientes y usuarios estén familiarizados.
 * La documentación no puede ser ambigua, es decir, su redacción debe ayudar a entender de una y solo una manera la forma de actuar del sistema para cualquier tipo de usuario.
 * La documentación debe ser tanto gramatical como fotográficamente correcta.
-![](https://tpc.googlesyndication.com/simgad/18381843618791889914)
