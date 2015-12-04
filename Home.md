@@ -50,7 +50,7 @@ El resultado de la planificación del proyecto es el siguiente.
 
 Para obtener el coste total que supondría a nuestra empresa  la realización de este proyecto, habría que agregar una serie de costes de producción, prorrateados entre los distintos proyectos que se están llevando a cabo, por lo que el total ascendería a 933,32€.
 
-Puede acceder a una descripción más detallada de la misma en este enlace.
+Puede acceder a una descripción más detallada de la misma en [este enlace](https://github.com/Titan-Soft-Solutions/GestorDeTrabajadores/wiki/Planificaci%C3%B3n).
 ## Actas 
 Aquí se enlaza a todas las actas de reunión de la empresa, no sólo las relacionadas con el proyecto.
 
