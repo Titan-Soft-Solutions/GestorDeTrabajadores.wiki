@@ -2,7 +2,7 @@ Se ha seguido el modelo de procesos ISO 12207 para realizar el análisis de requ
  
 La siguiente documentación detalla aquellos requisitos y funcionalidades que este proceso analiza y el cual aplicaremos a este proyecto.
  
-**Especificaciones funcionales y de capacidad **
+**Especificaciones funcionales y de capacidad**
 
 A continuación se especifican aquellos requisitos funcionales que el sistema deberá implementar en la iteración 1
 RF.1 La aplicación gestora de trabajadores tiene que poder añadir información sobre un nuevo trabajador.
