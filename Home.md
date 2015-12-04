@@ -37,19 +37,20 @@ Estos casos de uso se priorizarán teniendo en cuenta el valor de negocio de cad
 
 ## Planificación
 El resultado de la planificación del proyecto es el siguiente.
-Puede acceder a una descripción más detallada de la misma en este enlace.
 
 | Iteración | Etapa | Fecha Inicio | Fecha Fin | Trabajo | Costo
 | :--------:|:-----:| :-----------:| :--------:| :------:| :---:
-|0	|Inicio	        |02/12/15	|02/12/15	|7h	|80€
+|0	|Inicio	        |02/12/15	|02/12/15	|7h	|70€
 |1	|Elaboración	|03/12/15	|04/12/15	|10h	|265€
 |2	|Construcción	|03/04/15	|04/12/15	|7h	|175€
 |3	|Construcción	|04/12/15	|05/12/15	|6h	|160€
 |4	|Construcción	|04/12/15	|05/12/15	|6h	|105€
 |5	|Transición	|05/12/15	|07/12/15	|6h	|135€
-| 	| 	 	|               |TOTAL	        |42h	|645€
+| 	| 	 	|               |TOTAL	        |42h	|910€
 
+Para obtener el coste total que supondría a nuestra empresa  la realización de este proyecto, habría que agregar una serie de costes de producción, prorrateados entre los distintos proyectos que se están llevando a cabo, por lo que el total ascendería a 933,32€.
 
+Puede acceder a una descripción más detallada de la misma en este enlace.
 ## Actas 
 Aquí se enlaza a todas las actas de reunión de la empresa, no sólo las relacionadas con el proyecto.
 
