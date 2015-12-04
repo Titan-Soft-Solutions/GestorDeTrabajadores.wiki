@@ -15,3 +15,5 @@ Diagrama de casos de uso
 
 ![](https://drive.google.com/open?id=0B2vcnU4zFHffV2F5MkFzZGwyTUk)
 
+Diagrama de clases de diseño
+
