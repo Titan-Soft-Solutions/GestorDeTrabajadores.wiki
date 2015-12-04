@@ -12,5 +12,3 @@ Caso de Uso
 * Escenario Alternativo:No se pudo agregar el trabajador. Se muestra el mensaje de error y se reinicia el caso de uso.
 
 
-
-
