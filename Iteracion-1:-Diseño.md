@@ -11,4 +11,7 @@ Caso de Uso
 * Postcondiciones: El trabajador y todos los datos quedan registrados en la agenda.
 * Escenario Alternativo:No se pudo agregar el trabajador. Se muestra el mensaje de error y se reinicia el caso de uso.
 
+Diagrama de casos de uso
+
+![](https://drive.google.com/open?id=0B2vcnU4zFHffV2F5MkFzZGwyTUk)
 
