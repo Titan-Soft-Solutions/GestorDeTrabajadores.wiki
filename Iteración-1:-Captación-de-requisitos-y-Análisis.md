@@ -58,14 +58,14 @@ Tanto la documentación como la ayuda del sistema deberán contar con explicacio
  
 El sistema deberá contar con un entorno similar o superior al siguiente:
  
-·         Hardware necesario para el despliegue del sistema
-o   Procesador i5-4460
-o   4GB de RAM
-o   Disco Duro 500GB
-·         Software necesario para el despliegue del sistema
-o   Windows 10
-o   Java 7
-o   Base de datos MySQL en el propio ordenador
+* **Hardware necesario para el despliegue del sistema**
+* Procesador i5-4460
+* 4GB de RAM
+* Disco Duro 500GB
+* **Software necesario para el despliegue del sistema**
+* Windows 10
+* Java 7
+* Base de datos MySQL en el propio ordenador
  
 **Requisitos de la documentación de usuario**
  
