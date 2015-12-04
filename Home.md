@@ -1,1 +1,53 @@
-Welcome to the GestorDeTrabajadores wiki!
+# Gestor de Trabajadores
+Gestor de Trabajadores es el proyecto de una aplicación creada a medida para Grupo Eulen, que les permitirá gestionar su plantilla de trabajadores de manera informatizada.
+
+## Captura inicial de requisitos
+El cliente en una serie de reuniones ha pedido cuatro funcionalidades básicas. La aplicación debe poder añadir información sobre nuevos trabajadores. Del mismo modo, desea que ésta pueda buscar dichos trabajadores para poder visualizar sus datos, y en caso de necesitar modificación, que se pueda realizar. También ha pedido que se pueda borrar toda información referente a un trabajador concreto.
+
+Con estos datos se ha elaborado una lista de requisitos que cumplan todo lo hablado con el cliente.
+
+RF.1 La aplicación gestora de trabajadores tiene que poder añadir información sobre un nuevo trabajador. 
+RF.2 La aplicación gestora de trabajadores tiene que poder borrar toda información sobre un trabajador. 
+RF.3 La aplicación gestora de trabajadores tiene que poder modificar información sobre un trabajador. 
+RF.4 La aplicación gestora de trabajadores tiene que poder buscar información sobre un trabajador.
+
+## Especificación inicial y priorización de los casos de uso
+
+A partir de los requisitos obtenidos en la primera reunión con el cliente, se ha decidido crear un caso de uso para cumplir con cada requisito funcional:
+
+***
+
+[INSERTAR IMAGEN AQUI]
+
+***
+Caso de uso 1: Añadir trabajador. Cumple Requisito Funcional 1 
+Caso de uso 2: Borrar trabajador. Cumple Requisito Funcional 2 
+Caso de uso 3: Modificar trabajador. Cumple Requisito Funcional 3 
+Caso de uso 4: Buscar trabajador. Cumple Requisito Funcional 4
+
+Estos casos de uso se priorizarán teniendo en cuenta el valor de negocio de cada uno de ellos y los riesgos y dependencias que pueda haber entre ellos:
+
+* Caso de uso 1: Añadir trabajador
+  * Se le asigna prioridad 1, puesto que el poder agregar trabajadores a la base de datos supone un mayor interés para el cliente que cualquier otra funcionalidad. Además, el resto de casos de uso dependen de que haya trabajadores insertados en el sistema.
+* Casos de uso 2 y 4: Borrar trabajador y Buscar trabajador.
+  * Se les asigna prioridad 2, puesto que suponen el mismo valor de negocio al cliente, aportando menor valor que el caso de uso 1 y mayor valor que el caso de uso 3.
+* Caso de uso 3: Modificar trabajador
+  * Se le asigna prioridad 3, ya que el valor aportado es el menor de todos los casos de uso, y por tanto el que menos urge implementar.
+
+
+## Planificación
+
+## Actas 
+Aquí se enlaza a todas las actas de reunión de la empresa, no sólo las relacionadas con el proyecto.
+
+* [2015-09-29](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-09-29.pdf)
+* [2015-10-07](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-10-07.pdf)
+* [2015-10-13](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-10-13.pdf)
+* [2015-10-14](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-10-14.pdf)
+* [2015-11-05](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-11-05.pdf)
+* [2015-11-10](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-11-10.pdf)
+* [2015-11-12](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-11-12.pdf)
+* [2015-11-13](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-11-13.pdf)
+* [2015-11-16](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-11-16.pdf)
+* [2015-11-17](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-11-17.pdf)
+* [2015-11-30](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-11-30.pdf)
