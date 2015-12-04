@@ -10,3 +10,6 @@ Caso de Uso
 * Precondiciones: Deben introducirse el DNI de forma correcta, y debe existir un trabajador con el DNI especificado.
 * Postcondiciones: Se muestran al usuario los datos del trabajador que coincidan con el DNI especificado.
 * Escenario Alternativo: No se pudo mostrar el contacto. Se muestro el mensaje de error y se reinicia el caso de uso.
+
+Diagrama de casos de uso
+Diagrama de clases de diseño
