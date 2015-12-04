@@ -20,10 +20,10 @@ A partir de los requisitos obtenidos en la primera reunión con el cliente, se h
 [INSERTAR IMAGEN AQUI]
 
 ***
-Caso de uso 1: Añadir trabajador. Cumple Requisito Funcional 1 
-Caso de uso 2: Borrar trabajador. Cumple Requisito Funcional 2 
-Caso de uso 3: Modificar trabajador. Cumple Requisito Funcional 3 
-Caso de uso 4: Buscar trabajador. Cumple Requisito Funcional 4
+Caso de uso 1: Añadir trabajador. Cumple Requisito Funcional 1   
+Caso de uso 2: Borrar trabajador. Cumple Requisito Funcional 2   
+Caso de uso 3: Modificar trabajador. Cumple Requisito Funcional 3   
+Caso de uso 4: Buscar trabajador. Cumple Requisito Funcional 4  
 
 Estos casos de uso se priorizarán teniendo en cuenta el valor de negocio de cada uno de ellos y los riesgos y dependencias que pueda haber entre ellos:
 
