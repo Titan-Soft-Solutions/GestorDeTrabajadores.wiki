@@ -12,3 +12,6 @@ Caso de Uso
 * Escenario Alternativo: No se pudo modificarel contacto. Se muestro el mensaje de error y se reinicia el caso de uso.
 
 
+Diagrama de casos de uso
+Diagrama de clases de diseño
+
