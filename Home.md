@@ -7,11 +7,8 @@ El cliente en una serie de reuniones ha pedido cuatro funcionalidades básicas. 
 Con estos datos se ha elaborado una lista de requisitos que cumplan todo lo hablado con el cliente.
 
 RF.1 La aplicación gestora de trabajadores tiene que poder añadir información sobre un nuevo trabajador. 
-
 RF.2 La aplicación gestora de trabajadores tiene que poder borrar toda información sobre un trabajador. 
-
 RF.3 La aplicación gestora de trabajadores tiene que poder modificar información sobre un trabajador. 
-
 RF.4 La aplicación gestora de trabajadores tiene que poder buscar información sobre un trabajador.
 
 ## Especificación inicial y priorización de los casos de uso
