@@ -12,7 +12,9 @@ Caso de Uso
 * Escenario Alternativo: No se pudo borrar el trabajador. Se muestra el mensaje de error y se reinicia el caso de uso.
 
 
+Diagrama de casos de uso
 
+Diagrama de clases de diseño
 
 
 
