@@ -5,7 +5,8 @@ La siguiente documentación detalla aquellos requisitos y funcionalidades que es
 **Especificaciones funcionales y de capacidad**
 
 A continuación se especifican aquellos requisitos funcionales que el sistema deberá implementar en la iteración 1
-RF.1 La aplicación gestora de trabajadores tiene que poder añadir información sobre un nuevo trabajador.
+
+* RF.1 La aplicación gestora de trabajadores tiene que poder añadir información sobre un nuevo trabajador.
 
 **Especificaciones de seguridad, incluyendo aquellos relacionados con el compromiso de la información sensible**
  
