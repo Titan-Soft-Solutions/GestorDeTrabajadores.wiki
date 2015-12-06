@@ -44,15 +44,15 @@ Tanto la documentación como la ayuda del sistema deberán contar con explicacio
 * Número de cuenta bancaria: Número de la cuenta bancaria del trabajador. Campo Varchar2
 
 **- Requisitos:**
-* El DNI es la clave primaria, no podrá repetirse y no podrá ser nulo.
+* El DNI es la clave primaria, no podrá repetirse, no podrá ser nulo y tendrá el siguiente formato XXXXXXXX-[LETRA]
 * El nombre no podrá ser nulo.
 * El apellido no podrá ser nulo.
 * El teléfono tendrá que tener el formato 6XXXXXXXX y no podrá ser nulo.
-* El email no podrá ser nulo.
+* El email tendrá que tener el formato XXXX@XXX.XXX no podrá ser nulo.
 * El tipo de contrato no podrá ser nulo.
 * El sueldo no podrá ser nulo y deberá ser igual o mayor al salario mínimo interprofesional.
-* El número de seguridad social no podrá ser nulo y no repetirse.
-* El número de cuenta no podrá ser nulo y no repetirse.
+* El número de seguridad social no podrá ser nulo, no repetirse y tendrá el siguiente formato XX-XXXXXXXX-XX.
+* El número de cuenta no podrá ser nulo, no repetirse y tendrá el siguiente formato XXXX-XXXXXXXXXXXXXXXXXXXX.
  
 **Requisitos de instalación y aceptación del producto software**
  
