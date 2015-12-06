@@ -48,7 +48,7 @@ Tanto la documentación como la ayuda del sistema deberán contar con explicacio
 * El nombre no podrá ser nulo.
 * El apellido no podrá ser nulo.
 * El teléfono tendrá que tener el formato 6XXXXXXXX
-* El email no podrá ser nulo y no podrá repetirse.
+* El email no podrá ser nulo.
 * El tipo de contrato no podrá ser nulo.
 * El sueldo no podrá ser nulo y deberá ser igual o mayor al salario mínimo interprofesional.
 * El número de seguridad social no podrá ser nulo y no repetirse.
