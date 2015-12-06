@@ -64,18 +64,24 @@ Como se recoge en los documentos de captura de requisitos inicial, y priorizaci�
 [INSERTAR IMAGEN AQUI]
 ***
 
-Caso de uso 1: Añadir trabajador. Cumple Requisito Funcional 1 
-Caso de uso 2: Borrar trabajador. Cumple Requisito Funcional 2 
-Caso de uso 3: Modificar trabajador. Cumple Requisito Funcional 3 
-Caso de uso 4: Buscar trabajador. Cumple Requisito Funcional 4
- 
+Caso de uso 1: Añadir trabajador. Cumple Requisito Funcional 1   
+Caso de uso 2: Borrar trabajador. Cumple Requisito Funcional 2  
+Caso de uso 3: Modificar trabajador. Cumple Requisito Funcional 3  
+Caso de uso 4: Buscar trabajador. Cumple Requisito Funcional 4  
+  
+  
 Estos casos de uso se priorizarán teniendo en cuenta el valor de negocio de cada uno de ellos y los riesgos y dependencias que pueda haber entre ellos:
 * Caso de uso 1: Añadir trabajador
   * Se le asigna prioridad 1, puesto que el poder agregar trabajadores a la base de datos supone un mayor interés para el cliente que cualquier otra funcionalidad. Además, el resto de casos de uso dependen de que haya trabajadores insertados en el sistema.
+    * Añadir trabajador corresponderá con la iteración 1.
 * Caso de uso 2 y 4: Borrar trabajador y Buscar trabajador.
-  * Se les asigna prioridad 2, puesto que suponen el mismo valor de negocio al cliente, aportando menor valor que el caso de uso 1 y mayor valor que el caso de uso 3.
+  * Se les asigna prioridad 2, puesto que suponen el mismo valor de negocio al cliente, aportando menor valor que el caso de uso 1 y mayor valor que el caso de uso 3.  
+    * Borrar trabajador corresponderá con la iteración 2
+    * Buscar trabajador corresponderá con la iteración 3
 * Caso de uso 3: Modificar trabajador
   * Se le asigna prioridad 3, ya que el valor aportado es el menor de todos los casos de uso, y por tanto el que menos urge implementar.
+    * Modificar trabajador corresponderá con la iteración 4  
+
 A partir de lo anterior, se generará una iteración para crear el plan de proyecto, una iteración para cada caso de uso, y una iteración final para la etapa de transición.
 Los esfuerzos estimados para las distintas actividades se muestran en la siguiente tabla, en horas/persona.
 Actividades como la entrega del producto se contabilizarán como 0 horas, puesto que se realizará habilitando el acceso del cliente al repositorio GIT, donde se encontrará el producto software junto a la documentación necesaria para su instalación y uso. El despliegue del producto será realizada por el técnico de sistemas de la empresa del cliente.
