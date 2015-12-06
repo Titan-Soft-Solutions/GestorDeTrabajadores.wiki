@@ -76,8 +76,8 @@ Estos casos de uso se priorizarán teniendo en cuenta el valor de negocio de cad
     * Añadir trabajador corresponderá con la iteración 1.
 * Caso de uso 2 y 4: Borrar trabajador y Buscar trabajador.
   * Se les asigna prioridad 2, puesto que suponen el mismo valor de negocio al cliente, aportando menor valor que el caso de uso 1 y mayor valor que el caso de uso 3.  
-    * Borrar trabajador corresponderá con la iteración 2
-    * Buscar trabajador corresponderá con la iteración 3
+    * Borrar trabajador corresponderá con la iteración 3
+    * Buscar trabajador corresponderá con la iteración 2
 * Caso de uso 3: Modificar trabajador
   * Se le asigna prioridad 3, ya que el valor aportado es el menor de todos los casos de uso, y por tanto el que menos urge implementar.
     * Modificar trabajador corresponderá con la iteración 4  
