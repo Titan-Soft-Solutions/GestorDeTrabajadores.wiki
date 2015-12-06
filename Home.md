@@ -17,7 +17,7 @@ A partir de los requisitos obtenidos en la primera reunión con el cliente, se h
 
 ***
 
-[INSERTAR IMAGEN AQUI]
+![](https://raw.githubusercontent.com/Titan-Soft-Solutions/GestorDeTrabajadores/master/Recursos/CDU%20General.jpg)
 
 ***
 Caso de uso 1: Añadir trabajador. Cumple Requisito Funcional 1   
