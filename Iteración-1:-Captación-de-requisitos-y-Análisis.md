@@ -47,7 +47,7 @@ Tanto la documentación como la ayuda del sistema deberán contar con explicacio
 * El DNI es la clave primaria, no podrá repetirse y no podrá ser nulo.
 * El nombre no podrá ser nulo.
 * El apellido no podrá ser nulo.
-* El teléfono tendrá que tener el formato 6XXXXXXXX
+* El teléfono tendrá que tener el formato 6XXXXXXXX y no podrá ser nulo.
 * El email no podrá ser nulo.
 * El tipo de contrato no podrá ser nulo.
 * El sueldo no podrá ser nulo y deberá ser igual o mayor al salario mínimo interprofesional.
