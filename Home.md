@@ -14,12 +14,8 @@ RF.4 La aplicación gestora de trabajadores tiene que poder buscar información 
 ## Especificación inicial y priorización de los casos de uso
 
 A partir de los requisitos obtenidos en la primera reunión con el cliente, se ha decidido crear un caso de uso para cumplir con cada requisito funcional:
+![](https://github.com/Titan-Soft-Solutions/GestorDeTrabajadores/blob/master/Recursos/CDU%20General.jpg)
 
-***
-
-![](https://raw.githubusercontent.com/Titan-Soft-Solutions/GestorDeTrabajadores/master/Recursos/CDU%20General.jpg)
-
-***
 Caso de uso 1: Añadir trabajador. Cumple Requisito Funcional 1   
 Caso de uso 2: Borrar trabajador. Cumple Requisito Funcional 2   
 Caso de uso 3: Modificar trabajador. Cumple Requisito Funcional 3   
