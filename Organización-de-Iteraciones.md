@@ -16,7 +16,7 @@ Ademas se han priorizado estos casos de uso, las prioridades se miden de menor a
 * Iteración 2 – Caso de Uso 2 – Prioridad 2
 * Iteración 3 – Caso de Uso 4 – Prioridad 2
 * Iteración 4 – Caso de Uso 3 – Prioridad 3
-* Iteración 5 – Integración, Despliegue, Documentación y entrega. – Prioridad 4
+* Iteración 5 – Integración, Documentación y entrega. – Prioridad 4
 
 
 
