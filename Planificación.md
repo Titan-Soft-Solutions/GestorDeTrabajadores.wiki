@@ -60,9 +60,7 @@ Las distintas tareas que tendrán lugar en el actual proyecto llevan asociados u
 ### Estimación del esfuerzo y programación temporal para la terminación de las tareas
 Como se recoge en los documentos de captura de requisitos inicial, y priorización de los casos de uso, cada uno de ellos da origen a un caso de uso priorizado de la siguiente forma:
 
-***
-[INSERTAR IMAGEN AQUI]
-***
+![](https://github.com/Titan-Soft-Solutions/GestorDeTrabajadores/blob/master/Recursos/CDU%20General.jpg)
 
 Caso de uso 1: Añadir trabajador. Cumple Requisito Funcional 1   
 Caso de uso 2: Borrar trabajador. Cumple Requisito Funcional 2  
