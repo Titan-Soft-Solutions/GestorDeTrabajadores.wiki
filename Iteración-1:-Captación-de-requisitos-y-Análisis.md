@@ -51,8 +51,8 @@ Tanto la documentación como la ayuda del sistema deberán contar con explicacio
 * El email tendrá que tener el formato XXXX@XXX.XXX no podrá ser nulo.
 * El tipo de contrato no podrá ser nulo.
 * El sueldo no podrá ser nulo y deberá ser igual o mayor al salario mínimo interprofesional.
-* El número de seguridad social no podrá ser nulo, no repetirse y tendrá el siguiente formato XX-XXXXXXXX-XX.
-* El número de cuenta no podrá ser nulo, no repetirse y tendrá el siguiente formato XXXX-XXXXXXXXXXXXXXXXXXXX.
+* El número de seguridad social no podrá ser nulo, no repetirse y tendrá el siguiente formato XXXXXXXXXXXX.
+* El número de cuenta no podrá ser nulo, no repetirse y tendrá el siguiente formato XXXXXXXXXXXXXXXXXXXX.
  
 **Requisitos de instalación y aceptación del producto software**
  
