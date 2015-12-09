@@ -61,7 +61,6 @@ Aquí se enlaza a todas las actas de reunión de la empresa, no sólo las relaci
 * [2015-11-16](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-11-16.pdf)
 * [2015-11-17](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-11-17.pdf)
 * [2015-11-30](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-11-30.pdf)
-
 * [2015-12-01](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta2015-12-01.pdf)
 * [2015-12-02-Mañana](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta%202015-12-02%20-%20Ma%C3%B1ana.pdf)
 * [2015-12-02-Tarde](https://github.com/Titan-Soft-Solutions/Wiki/blob/master/Actas/Acta2015-12-02-Tarde.pdf)
